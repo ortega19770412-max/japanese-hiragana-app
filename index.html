@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>일본어 히라가나·카타카나 학습 + 단어 게임</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>일본어 학습 앱</h1>
+    <nav>
+      <button data-page="home">홈</button>
+      <button data-page="learning">문자 학습</button>
+      <button data-page="quiz">퀴즈</button>
+      <button data-page="wordgame">단어 게임</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 홈 -->
+    <section id="page-home" class="page">
+      <h2>무엇을 할까요?</h2>
+      <ul>
+        <li><button data-go="learning">히라가나·카타카나 표 보기</button></li>
+        <li><button data-go="quiz">문자 퀴즈</button></li>
+        <li><button data-go="wordgame">일본어 단어 게임</button></li>
+      </ul>
+    </section>
+
+    <!-- 학습 -->
+    <section id="page-learning" class="page hidden">
+      <div class="tabs">
+        <button class="tab-btn active" data-charset="hiragana">히라가나</button>
+        <button class="tab-btn" data-charset="katakana">카타카나</button>
+      </div>
+      <div class="char-grid" id="charGrid"></div>
+    </section>
+
+    <!-- 퀴즈 -->
+    <section id="page-quiz" class="page hidden">
+      <div id="quizArea"></div>
+      <div id="quizResult" class="hidden"></div>
+    </section>
+
+    <!-- 단어 게임 -->
+    <section id="page-wordgame" class="page hidden">
+      <div id="wordGameArea"></div>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
